@@ -34,7 +34,7 @@ export const experience = [
       "Build n8n workflows and BigQuery / SQL ETL pipelines that replace manual processes. Many of them run in production today.",
       "Develop RPA bots with Playwright that turn bulk data loads from hours of manual work into seconds.",
       "Build AI-powered chatbots for managers.",
-      "Designed and built an end-to-end automation that controls how negotiated transport rates are loaded and flags incorrect loads, with BigQuery SQL, scheduled jobs, n8n-style workflows, a web dashboard and an LLM assistant. The dashboard is live; the jobs are in development, pending the team's approval.",
+      "Transport rate load control: end-to-end pipeline with BigQuery, orchestrated jobs, n8n-style workflows that deliver the bulk-load Excel files per carrier, a web dashboard in three languages and an LLM assistant that answers questions about the data. The cross-check between negotiated and loaded rates has already caught incorrectly loaded rates. The dashboard is live and the jobs are on their way to production.",
     ],
     tags: ["n8n", "BigQuery", "SQL", "Playwright", "Claude", "ETL"],
   },
@@ -74,7 +74,7 @@ export type Project = {
 export const caseStudy = {
   title: "Transport rate load control",
   context: "Accenture · Logistics operation · 2026",
-  status: "Dashboard live · Jobs in development, pending approval",
+  status: "Dashboard live · Jobs on their way to production",
   problem:
     "Rates negotiated with carriers had to be loaded into an internal rates system for two business lines, long-haul and last-mile. Nobody could quickly see what was still pending, what had been loaded wrong or how long it had been waiting.",
   steps: [
@@ -86,7 +86,7 @@ export const caseStudy = {
     { name: "AI assistant", desc: "An LLM chat that answers questions about the dashboard data, stays on topic and fails gracefully." },
   ],
   result:
-    "The cross-check already caught return legs loaded with the round-trip price instead of the difference, and it separates \"not loaded\" from \"loaded wrong\" so the team can fix the right thing.",
+    "The cross-check between negotiated and loaded rates has already caught incorrectly loaded rates, and it separates \"not loaded\" from \"loaded wrong\" so the team can fix the right thing.",
   tags: ["BigQuery", "SQL", "Job orchestration", "n8n-style workflows", "Python", "HTML/CSS/JS", "Drive & Sheets APIs", "LLM"],
 };
 
