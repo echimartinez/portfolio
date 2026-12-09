@@ -1,14 +1,18 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
+const description =
+  "AI Automation Engineer. I design and ship end-to-end automations and AI agents with n8n, Claude, BigQuery and Playwright, and build the web apps around them. Remote or Mar del Plata, Argentina.";
+
 export const metadata: Metadata = {
-  title: "Ezequiel Martinez — Data Analyst & Automation Developer",
-  description: "Portfolio of Ezequiel Martinez. Data Analyst & Automation Developer at Accenture working for MercadoLibre. Specialized in n8n, BigQuery, SQL and Claude API.",
+  metadataBase: new URL("https://portfolio-nine-eta-96.vercel.app"),
+  title: "Ezequiel Martinez | AI Automation Engineer",
+  description,
   openGraph: {
-    title: "Ezequiel Martinez — Data Analyst & Automation Developer",
-    description: "ETL pipelines, automated workflows and AI integrations.",
-    url: "https://ezequielmartinez.vercel.app",
-    siteName: "Ezequiel Martinez Portfolio",
+    title: "Ezequiel Martinez | AI Automation Engineer",
+    description,
+    url: "/",
+    siteName: "Ezequiel Martinez",
     locale: "en_US",
     type: "website",
   },
