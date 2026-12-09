@@ -1,8 +1,9 @@
-import { agents, demos, experience, links, process, products, services, stack, type Project } from "./content";
+import { agents, caseStudy, demos, experience, links, process, products, services, stack, type Project } from "./content";
 
 const nav = [
   { href: "#work", label: "Work" },
   { href: "#experience", label: "Experience" },
+  { href: "#case-study", label: "Case study" },
   { href: "#projects", label: "Projects" },
   { href: "#stack", label: "Stack" },
   { href: "#contact", label: "Contact" },
@@ -167,6 +168,34 @@ export default function Home() {
               </article>
             ))}
           </div>
+        </Section>
+
+        <Section id="case-study" label="case study" title={caseStudy.title}>
+          <article className="rounded-2xl border border-line bg-panel p-6 sm:p-8">
+            <div className="flex flex-wrap items-center justify-between gap-2 font-mono text-xs">
+              <span className="text-muted">{caseStudy.context}</span>
+              <span className="rounded-full border border-emerald-900/60 bg-emerald-950/40 px-2.5 py-0.5 text-emerald-400">{caseStudy.status}</span>
+            </div>
+            <h3 className="mt-6 text-sm font-semibold uppercase tracking-wide text-accent">Problem</h3>
+            <p className="mt-2 text-sm leading-relaxed text-muted">{caseStudy.problem}</p>
+            <h3 className="mt-6 text-sm font-semibold uppercase tracking-wide text-accent">What I built</h3>
+            <ol className="mt-3 grid gap-3 sm:grid-cols-2">
+              {caseStudy.steps.map((s, i) => (
+                <li key={s.name} className="rounded-lg border border-line/70 p-4">
+                  <div className="text-sm font-semibold text-white">
+                    <span className="mr-2 font-mono text-xs text-accent">0{i + 1}</span>
+                    {s.name}
+                  </div>
+                  <p className="mt-1 text-xs leading-relaxed text-muted">{s.desc}</p>
+                </li>
+              ))}
+            </ol>
+            <h3 className="mt-6 text-sm font-semibold uppercase tracking-wide text-accent">Result so far</h3>
+            <p className="mt-2 text-sm leading-relaxed text-muted">{caseStudy.result}</p>
+            <div className="mt-5">
+              <Tags tags={caseStudy.tags} />
+            </div>
+          </article>
         </Section>
 
         <Section id="projects" label="projects" title="Products I've built">

@@ -34,6 +34,7 @@ export const experience = [
       "Build n8n workflows and BigQuery / SQL ETL pipelines that replace manual processes. Many of them run in production today.",
       "Develop RPA bots with Playwright that turn bulk data loads from hours of manual work into seconds.",
       "Build AI-powered chatbots for managers.",
+      "Transport rate load control: end-to-end pipeline with BigQuery, orchestrated jobs, n8n-style workflows that deliver the bulk-load Excel files per carrier, a web dashboard in three languages and an LLM assistant that answers questions about the data. The cross-check between negotiated and loaded rates has already caught incorrectly loaded rates. The dashboard is live and the jobs are on their way to production.",
     ],
     tags: ["n8n", "BigQuery", "SQL", "Playwright", "Claude", "ETL"],
   },
@@ -68,6 +69,25 @@ export type Project = {
   tags: string[];
   live?: string;
   repo?: string;
+};
+
+export const caseStudy = {
+  title: "Transport rate load control",
+  context: "Accenture · Logistics operation · 2026",
+  status: "Dashboard live · Jobs on their way to production",
+  problem:
+    "Rates negotiated with carriers had to be loaded into an internal rates system for two business lines, long-haul and last-mile. Nobody could quickly see what was still pending, what had been loaded wrong or how long it had been waiting.",
+  steps: [
+    { name: "Discovery", desc: "Defined the business rules with the process owner, such as how to price the return leg and how to match negotiated rates against loaded ones." },
+    { name: "Rate control", desc: "A job that validates the negotiated-rate tickets and writes the result to BigQuery." },
+    { name: "Bulk-load files", desc: "One job per business line builds the Excel load file for each carrier, and a workflow delivers them to Drive, replacing the old ones." },
+    { name: "Load check", desc: "A daily snapshot that matches negotiated vs. loaded rates and classifies every case: loaded OK, already loaded, price mismatch, validity gap, missing carrier." },
+    { name: "Web dashboard", desc: "Pending items, loads per day and aging, with Excel export, in three languages, light and dark mode, and mobile." },
+    { name: "AI assistant", desc: "An LLM chat that answers questions about the dashboard data, stays on topic and fails gracefully." },
+  ],
+  result:
+    "The cross-check between negotiated and loaded rates has already caught incorrectly loaded rates, and it separates \"not loaded\" from \"loaded wrong\" so the team can fix the right thing.",
+  tags: ["BigQuery", "SQL", "Job orchestration", "n8n-style workflows", "Python", "HTML/CSS/JS", "Drive & Sheets APIs", "LLM"],
 };
 
 export const products: Project[] = [
