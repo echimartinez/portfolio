@@ -1,0 +1,130 @@
+export const links = {
+  email: "mailto:echimartinez@gmail.com",
+  emailLabel: "echimartinez@gmail.com",
+  linkedin: "https://www.linkedin.com/in/ezequiel-martinez-ai",
+  github: "https://github.com/echimartinez",
+};
+
+export const services = [
+  {
+    title: "End-to-end automations",
+    desc: "From discovery to production: I map the process, design the flow, build it with n8n, SQL and BigQuery, integrate it with the team's tools and keep it running.",
+  },
+  {
+    title: "AI agents & chatbots",
+    desc: "Agents and chatbots built with Claude that read, classify, answer and take action. At work for managers, and on my own for email, expenses and day-to-day paperwork.",
+  },
+  {
+    title: "RPA & data pipelines",
+    desc: "Playwright bots that turn bulk loads that took hours of manual work into seconds, and ETL pipelines in BigQuery that feed the rest of the flow.",
+  },
+  {
+    title: "Full-stack apps",
+    desc: "When the automation needs a product around it, I build it: Next.js, React, MongoDB and Vercel, with payments through Mercado Pago.",
+  },
+];
+
+export const experience = [
+  {
+    role: "Automation Developer",
+    company: "Accenture",
+    period: "Dec 2025 — Present",
+    bullets: [
+      "Design and ship end-to-end automations for several teams: discovery, design, development, integration and production rollout.",
+      "Build n8n workflows and BigQuery / SQL ETL pipelines that replace manual processes. Many of them run in production today.",
+      "Develop RPA bots with Playwright that turn bulk data loads from hours of manual work into seconds.",
+      "Build AI-powered chatbots for managers.",
+    ],
+    tags: ["n8n", "BigQuery", "SQL", "Playwright", "Claude", "ETL"],
+  },
+  {
+    role: "Data Analyst",
+    company: "Accenture",
+    period: "Dec 2024 — Dec 2025",
+    bullets: [
+      "Calculated KPIs and SLAs and built dashboards for the business.",
+      "Automated every manual task of the role. That data background is what I use today to design automations.",
+    ],
+    tags: ["SQL", "BigQuery", "KPIs", "Dashboards"],
+  },
+];
+
+export type Project = {
+  name: string;
+  kind: string;
+  desc: string;
+  tags: string[];
+  live?: string;
+  repo?: string;
+};
+
+export const products: Project[] = [
+  {
+    name: "NAC",
+    kind: "E-commerce · Client project",
+    desc: "Online store for a clothing brand from Tandil: catalog, cart, checkout with Mercado Pago, customer accounts and transactional emails.",
+    tags: ["Next.js", "MongoDB", "Mercado Pago", "NextAuth", "Resend", "Cloudinary", "Vercel"],
+    live: "https://nac-nac.vercel.app",
+  },
+  {
+    name: "Somos BLACK",
+    kind: "E-commerce · Client project",
+    desc: "Full-stack streetwear store built from scratch for a brand from Tandil, with online payments and user accounts.",
+    tags: ["Next.js", "MongoDB", "Mercado Pago", "NextAuth", "Tailwind"],
+    live: "https://black-tandil.vercel.app",
+    repo: "https://github.com/echimartinez/black-tandil",
+  },
+  {
+    name: "app-pilates",
+    kind: "Booking app · Client project",
+    desc: "Class booking app for a pilates studio: Google sign-in, and members can free up or reschedule their classes on their own.",
+    tags: ["Next.js", "React", "Google Auth", "Vercel"],
+  },
+];
+
+export const agents = [
+  { name: "Email manager", desc: "Classifies, summarizes and answers emails, and turns them into tasks." },
+  { name: "Health insurance assistant", desc: "Finds professionals, writes to them on WhatsApp and books the appointment." },
+  { name: "Expense tracker", desc: "Reads bank emails and keeps my expenses up to date." },
+  { name: "Career assistant", desc: "Reviews my profile and CV, searches job offers and prepares interviews." },
+  { name: "Prompt generator", desc: "Builds prompts for chats, agents and the API following Anthropic's best practices." },
+  { name: "AI nutritionist", desc: "Plans a weekly menu around my goals." },
+];
+
+export const demos: Project[] = [
+  {
+    name: "AI Data Classifier",
+    kind: "n8n + Claude API",
+    desc: "Receives free text through a webhook, classifies it with Claude (category, priority, sentiment) and saves the result to Google Sheets.",
+    tags: ["Claude API", "n8n", "Webhook"],
+    repo: "https://github.com/echimartinez/data-automation-workflows/tree/main/ai-pipelines",
+  },
+  {
+    name: "Sheets Monitor & Email Notifier",
+    kind: "n8n",
+    desc: "Checks a Google Sheet every hour, detects pending items and emails the team automatically.",
+    tags: ["n8n", "Google Sheets", "Gmail"],
+    repo: "https://github.com/echimartinez/data-automation-workflows/tree/main/n8n",
+  },
+  {
+    name: "Chicago Taxi — KPI & SLA Analytics",
+    kind: "BigQuery",
+    desc: "Six BigQuery queries for revenue tracking, SLA compliance, demand heatmaps and executive KPIs.",
+    tags: ["BigQuery", "SQL"],
+    repo: "https://github.com/echimartinez/data-automation-workflows/tree/main/sql",
+  },
+];
+
+export const process = [
+  { step: "Discover", desc: "Sit with the team, map the process and find where the hours go." },
+  { step: "Design", desc: "Define the flow, the data and where AI adds value and where it doesn't." },
+  { step: "Build", desc: "n8n, SQL, Playwright or code, whatever fits the problem best." },
+  { step: "Integrate", desc: "Connect it to the tools the team already uses." },
+  { step: "Run", desc: "Ship it to production, monitor it and keep improving it." },
+];
+
+export const stack = [
+  { group: "Automation & AI", items: ["n8n", "Claude API", "Claude Code", "AI agents", "Prompt engineering", "Playwright (RPA)", "Webhooks & REST APIs", "Apps Script"] },
+  { group: "Data", items: ["BigQuery", "SQL", "ETL pipelines", "PostgreSQL", "MySQL", "Python", "Power BI"] },
+  { group: "Web", items: ["Next.js", "React", "JavaScript", "MongoDB", "Tailwind", "NextAuth", "Mercado Pago", "Vercel"] },
+];
