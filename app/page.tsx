@@ -176,6 +176,14 @@ export default function Home() {
               <span className="text-muted">{caseStudy.context}</span>
               <span className="rounded-full border border-emerald-900/60 bg-emerald-950/40 px-2.5 py-0.5 text-emerald-400">{caseStudy.status}</span>
             </div>
+            <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
+              {caseStudy.metrics.map((m) => (
+                <div key={m.label} className="rounded-lg border border-accent/30 bg-accent/10 p-4">
+                  <div className="text-2xl font-bold text-white">{m.value}</div>
+                  <div className="mt-1 text-xs text-muted">{m.label}</div>
+                </div>
+              ))}
+            </div>
             <h3 className="mt-6 text-sm font-semibold uppercase tracking-wide text-accent">Problem</h3>
             <p className="mt-2 text-sm leading-relaxed text-muted">{caseStudy.problem}</p>
             <h3 className="mt-6 text-sm font-semibold uppercase tracking-wide text-accent">What I built</h3>
@@ -190,7 +198,7 @@ export default function Home() {
                 </li>
               ))}
             </ol>
-            <h3 className="mt-6 text-sm font-semibold uppercase tracking-wide text-accent">Result so far</h3>
+            <h3 className="mt-6 text-sm font-semibold uppercase tracking-wide text-accent">Result</h3>
             <p className="mt-2 text-sm leading-relaxed text-muted">{caseStudy.result}</p>
             <div className="mt-5">
               <Tags tags={caseStudy.tags} />
