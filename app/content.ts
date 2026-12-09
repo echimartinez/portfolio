@@ -38,6 +38,18 @@ export const experience = [
     tags: ["n8n", "BigQuery", "SQL", "Playwright", "Claude", "ETL"],
   },
   {
+    role: "Freelance Web Developer",
+    company: "Independent",
+    period: "Aug 2025 — Present · Remote",
+    bullets: [
+      "Build web apps and online stores on demand for clients, from requirements to deploy.",
+      "Somos BLACK: full-stack streetwear store with online payments and user accounts (somosblack.ar).",
+      "NAC: e-commerce for a clothing brand with Mercado Pago checkout, customer accounts and transactional emails (nac-nac.vercel.app).",
+      "app-pilates: class booking app for a pilates studio with Google sign-in, where members free up or reschedule their own classes.",
+    ],
+    tags: ["Next.js", "React", "MongoDB", "Mercado Pago", "NextAuth", "Vercel"],
+  },
+  {
     role: "Data Analyst",
     company: "Accenture",
     period: "Dec 2024 — Dec 2025",
@@ -71,7 +83,7 @@ export const products: Project[] = [
     kind: "E-commerce · Client project",
     desc: "Full-stack streetwear store built from scratch for a brand from Tandil, with online payments and user accounts.",
     tags: ["Next.js", "MongoDB", "Mercado Pago", "NextAuth", "Tailwind"],
-    live: "https://black-tandil.vercel.app",
+    live: "https://www.somosblack.ar",
     repo: "https://github.com/echimartinez/black-tandil",
   },
   {
