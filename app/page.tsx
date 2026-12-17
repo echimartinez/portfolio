@@ -176,7 +176,7 @@ export default function Home() {
               <span className="text-muted">{caseStudy.context}</span>
               <span className="rounded-full border border-emerald-900/60 bg-emerald-950/40 px-2.5 py-0.5 text-emerald-400">{caseStudy.status}</span>
             </div>
-            <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
+            <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3">
               {caseStudy.metrics.map((m) => (
                 <div key={m.label} className="rounded-lg border border-accent/30 bg-accent/10 p-4">
                   <div className="text-2xl font-bold text-white">{m.value}</div>
