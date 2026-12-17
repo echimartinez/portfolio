@@ -35,7 +35,7 @@ export const experience = [
       "Develop RPA bots with Playwright that turn bulk data loads from hours of manual work into seconds.",
       "Build AI-powered chatbots for managers.",
       "Transport rate load control: end-to-end pipeline in production that runs on its own every day at 6 AM in 2 minutes, replacing 5 hours of daily manual work (about 35 hours a week) shared by a team of 15 across three shifts. Built in about a month with BigQuery, orchestrated jobs, n8n-style workflows that deliver the bulk-load Excel files per carrier, a web dashboard in three languages and an LLM assistant. It added an error check that did not exist and has already caught incorrectly loaded rates.",
-      "AI agent for the rates dashboard: the team asks in plain language whether a rate is loaded or how much validity it has left, and the agent picks one of three tools (control data, a live query to the operational system and Excel export). Read-only, it rejects risky requests and keeps calculations deterministic. Validated on 17 of 17 test questions, including security tests. In production, with an estimated saving of about 65 hours a month.",
+      "AI agent for the rates dashboard: the team asks in plain language whether a rate is loaded or how much validity it has left, and the agent picks one of three tools (control data, a live query to the operational system and Excel export). Read-only, it rejects risky requests and keeps calculations deterministic. Tested with 50+ questions; in the formal 17-question battery, including security tests, it answered all 17 correctly. In production, with an estimated saving of about 65 hours a month.",
     ],
     tags: ["n8n", "BigQuery", "SQL", "Playwright", "Claude", "ETL"],
   },
@@ -94,7 +94,7 @@ export const caseStudy = {
     { value: "15", label: "people across 3 shifts off manual loads" },
     { value: "~1 month", label: "from discovery to production" },
     { value: "~65 h", label: "per month saved by the AI agent (estimate)" },
-    { value: "17/17", label: "agent test questions passed, incl. security" },
+    { value: "50+", label: "test questions; 17/17 correct in the formal battery, incl. security" },
   ],
   tags: ["BigQuery", "SQL", "Job orchestration", "n8n-style workflows", "Python", "HTML/CSS/JS", "Drive & Sheets APIs", "LLM", "Tool calling"],
 };
