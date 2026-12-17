@@ -35,6 +35,7 @@ export const experience = [
       "Develop RPA bots with Playwright that turn bulk data loads from hours of manual work into seconds.",
       "Build AI-powered chatbots for managers.",
       "Transport rate load control: end-to-end pipeline in production that runs on its own every day at 6 AM in 2 minutes, replacing 5 hours of daily manual work (about 35 hours a week) shared by a team of 15 across three shifts. Built in about a month with BigQuery, orchestrated jobs, n8n-style workflows that deliver the bulk-load Excel files per carrier, a web dashboard in three languages and an LLM assistant. It added an error check that did not exist and has already caught incorrectly loaded rates.",
+      "AI agent for the rates dashboard: the team asks in plain language whether a rate is loaded or how much validity it has left, and the agent picks one of three tools (control data, a live query to the operational system and Excel export). Read-only, it rejects risky requests and keeps calculations deterministic. Validated on 17 of 17 test questions, including security tests. In production, with an estimated saving of about 65 hours a month.",
     ],
     tags: ["n8n", "BigQuery", "SQL", "Playwright", "Claude", "ETL"],
   },
@@ -83,17 +84,19 @@ export const caseStudy = {
     { name: "Bulk-load files", desc: "One job per business line builds the Excel load file for each carrier, and a workflow delivers them to Drive, replacing the old ones." },
     { name: "Load check", desc: "A daily snapshot that matches negotiated vs. loaded rates and classifies every case: loaded OK, already loaded, price mismatch, validity gap, missing carrier." },
     { name: "Web dashboard", desc: "Pending items, loads per day and aging, with Excel export, in three languages, light and dark mode, and mobile." },
-    { name: "AI assistant", desc: "An LLM chat that answers questions about the dashboard data, stays on topic and fails gracefully." },
+    { name: "AI agent with tools", desc: "Integrated in the dashboard: the team asks in plain language if a rate is loaded or how much validity it has left. The agent picks one of three read-only tools (control data, live query to the operational system, Excel export), explains the answer and keeps the conversation context. It rejects risky requests and never calculates: the numbers stay deterministic." },
   ],
   result:
-    "About 35 hours a week of manual work saved (5 hours a day, every day), now done in 2 minutes. The new negotiated-vs-loaded cross-check, which didn't exist before, has already caught incorrectly loaded rates and separates \"not loaded\" from \"loaded wrong\" so the team fixes the right thing.",
+    "About 35 hours a week of manual work saved (5 hours a day, every day), now done in 2 minutes. The new negotiated-vs-loaded cross-check, which didn't exist before, has already caught incorrectly loaded rates and separates \"not loaded\" from \"loaded wrong\" so the team fixes the right thing. The AI agent answers in seconds questions that used to take minutes of manual queries.",
   metrics: [
     { value: "~35 h", label: "manual work saved per week" },
     { value: "2 min", label: "daily run, fully automatic" },
     { value: "15", label: "people across 3 shifts off manual loads" },
     { value: "~1 month", label: "from discovery to production" },
+    { value: "~65 h", label: "per month saved by the AI agent (estimate)" },
+    { value: "17/17", label: "agent test questions passed, incl. security" },
   ],
-  tags: ["BigQuery", "SQL", "Job orchestration", "n8n-style workflows", "Python", "HTML/CSS/JS", "Drive & Sheets APIs", "LLM"],
+  tags: ["BigQuery", "SQL", "Job orchestration", "n8n-style workflows", "Python", "HTML/CSS/JS", "Drive & Sheets APIs", "LLM", "Tool calling"],
 };
 
 export const products: Project[] = [
